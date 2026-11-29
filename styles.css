@@ -1,0 +1,11 @@
+body {
+    letter-spacing: 4px;
+    text-align: center;
+    background-color: #b7111b;
+    color: #fafbf4;
+    font-family: 'Kanit', sans-serif;
+}
+h1 {
+    font-size: 80px;
+    text-shadow: 5px -5px 5px black;
+}
